@@ -1,0 +1,1 @@
+Prepis nazov
